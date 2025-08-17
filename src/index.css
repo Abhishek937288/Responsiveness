@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+
+@utility container {
+  @apply max-w-6xl mx-auto;
+}
+
+@utility height-hero {
+  height: calc(100vh - 60px);
+}
